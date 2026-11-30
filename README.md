@@ -91,3 +91,6 @@ O uso de chatbot para tirar dúvidas está registrado em [docs/uso-de-IA.md](doc
     font-family: Jura, sans-serif;
     font-size: 20px;
 }
+
+
+##Mudança na documentação do Gabriel Pereira Dias a favor dos usos de ia 
