@@ -47,5 +47,5 @@ Um site que propõe diferentes tópicos sobre o universo em si, com o objetivo p
 O uso de chatbot para tirar dúvidas está registrado em [docs/uso-de-IA.md](docs/uso-de-IA.md). Ferramentas que editam o repositório ou geram código de forma autônoma não foram utilizadas.
 
 
-## Mudança na documentação do Gabriel Pereira Dias a favor dos usos de ia 
-## Mudança nos códigos de nav e formatação dos códigos pelo Pedro Saito
+### Mudança na documentação do Gabriel Pereira Dias a favor dos usos de ia 
+### Mudança nos códigos de nav e formatação dos códigos pelo Pedro Saito
