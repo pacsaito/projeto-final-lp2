@@ -94,3 +94,4 @@ O uso de chatbot para tirar dúvidas está registrado em [docs/uso-de-IA.md](doc
 
 
 ##Mudança na documentação do Gabriel Pereira Dias a favor dos usos de ia 
+##Mudança de nav e formatação dos códigos por Pedro Saito e Gabriel Pereira 
