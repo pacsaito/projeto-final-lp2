@@ -8,18 +8,30 @@ a {
     color: #FFFFFF;
     text-decoration: none;  
 }
-#navbar{
+#navbar {
     height: 148px;
+    width: 100%;
     font-family: 'Inter', sans-serif;
     font-size: 24px;
-    background-color: #111c35;
-    color: white;
+    background-color: #111C35;
+    color: #FFFFFF;
+
     display: flex;
     flex-direction: row;
-    gap: 60px;
     justify-content: center;
     align-items: center;
+    gap: 60px;
 }
+
+.nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #29BEF0;
+}
+
 #title-hero{
     font-family: 'Jura', sans-serif;
     font-size: 40px;

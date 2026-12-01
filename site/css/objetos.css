@@ -1,3 +1,26 @@
+#navbar {
+    height: 148px;
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    background-color: #111C35;
+    color: #FFFFFF;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #29BEF0;
+}
 
 .parte-inicio{
     background-image: url("../../img/ini2.jpg");
@@ -66,30 +89,16 @@ p{
 .imi{
     width: 250px;
     border-radius: 30%;
-    height: ;
+
     columns:1 ;
-    display flex center;
+    display:flex center;
 }
-.vai{
-    columns: ;
-}
+
 .imii{
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 10px;
-}
-#navbar{
-    height: 148px;
-    font-family: 'Inter', sans-serif;
-    font-size: 24px;
-    background-color: #111c35;
-    color: white;
-    display: flex;
-    flex-direction: row;
-    gap: 60px;
-    justify-content: center;
-    align-items: center;
 }
 
 #title-hero{
@@ -222,3 +231,4 @@ display: flex;
 flex-direction: row;
 gap: 300px;
 justify-content: space-around;
+}
