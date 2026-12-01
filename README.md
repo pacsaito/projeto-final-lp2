@@ -47,50 +47,5 @@ Um site que propõe diferentes tópicos sobre o universo em si, com o objetivo p
 O uso de chatbot para tirar dúvidas está registrado em [docs/uso-de-IA.md](docs/uso-de-IA.md). Ferramentas que editam o repositório ou geram código de forma autônoma não foram utilizadas.
 
 
-  **CSS PARA Computador**
-
-    footer{
-    padding: 100px;
-    background-color: #111C35;
-    display: flex;
-    flex-direction: row;
-    gap: 300px;
-    justify-content: space-around;
-}
-#card-logo{
-    background-color: #5267D9;
-    height: 300px;
-    min-width: 361px;
-    text-align: center;
-    border: #9875E8 solid 3px;
-}
-#frase-card-logo{
-    font-family: Jura, sans-serif;
-    color: #FFFFFF;
-    font-size: 36px;
-    text-align: center;
-}
-#texto-do-texto-logo{
-    font-family: Jura, sans-serif;
-    font-size: 20px;
-    color: #FFFFFF;
-}
-
-.frase{
-    display: flex;
-    flex-direction: column;
-}
-#botão-do-texto-logo{
-    width: 186px;
-    height: 47px;
-    background-color: #AAB4D0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #000000;
-    font-family: Jura, sans-serif;
-    font-size: 20px;
-}
-
-
-##Mudança na documentação do Gabriel Pereira Dias a favor dos usos de ia 
+## Mudança na documentação do Gabriel Pereira Dias a favor dos usos de ia 
+## Mudança nos códigos de nav e formatação dos códigos pelo Pedro Saito
